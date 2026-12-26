@@ -1,6 +1,6 @@
 # 足跡 sokuseki — Location for the Mudita Kompakt
 
-[![build](https://github.com/baud-9600/sokuseki/actions/workflows/build.yml/badge.svg)](https://github.com/baud-9600/sokuseki/actions/workflows/build.yml)
+[![build](https://github.com/baud-9600/sokuseki/actions/workflows/build.yml/badge.svg)](https://github.com/baud-9600/sokuseki/actions/workflows/build.yml) [![Open Weights Endorsed](https://kongeskog.github.io/boycott-claude/badges/open-weights-endorsed.svg)](https://kongeskog.github.io/boycott-claude/) [![Built Without Claude](https://kongeskog.github.io/boycott-claude/badges/no-claude.svg)](https://kongeskog.github.io/boycott-claude/)
 
 An OwnTracks client for the Kompakt's e-ink screen. It posts
 OwnTracks-compatible location messages to a Home Assistant OwnTracks HTTP
