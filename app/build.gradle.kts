@@ -24,7 +24,7 @@ android {
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "de.asdfghasdfgh.sokuseki"
+        applicationId = "de.asdfghasdfgh.location"
         // The Kompakt runs Android 12 (API 31). Targeting the installed OS keeps the
         // foreground-service and exact-alarm rules predictable.
         minSdk = 31
@@ -146,7 +146,7 @@ android {
         val demoApk = tasks.register<Copy>("demoApk") {
             from(layout.buildDirectory.file("outputs/apk/debug/app-debug.apk"))
             into(layout.buildDirectory.dir("outputs/apk/demo"))
-            rename { "sokuseki-demo.apk" }
+            rename { "location-demo.apk" }
         }
         tasks.matching { it.name == "assembleDebug" }.configureEach { finalizedBy(demoApk) }
     }

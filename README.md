@@ -1,4 +1,4 @@
-# 足跡 sokuseki — Location for the Mudita Kompakt
+# Location for the Mudita Kompakt
 
 [![build](https://github.com/baud-9600/sokuseki/actions/workflows/build.yml/badge.svg)](https://github.com/baud-9600/sokuseki/actions/workflows/build.yml)
 
@@ -8,8 +8,7 @@ webhook and is built to keep working while the phone sleeps: a foreground
 service, a wake lock around each fix, and an alarm that fires in Doze. There is
 no Google Play Services, no FusedLocationProvider and no MQTT library.
 
-*Sokuseki* (足跡) means footprints or tracks, the trail the phone leaves
-behind. The application id is `de.asdfghasdfgh.sokuseki`.
+The application id is `de.asdfghasdfgh.location`.
 
 | | |
 |:--:|:--:|
@@ -31,7 +30,7 @@ invented fixes and is not published.
 | | |
 |---|---|
 | Device | Mudita Kompakt (Android 12, API 31), e-ink |
-| App | `de.asdfghasdfgh.sokuseki`, 0.2.0 (20000), `arm64-v8a` |
+| App | `de.asdfghasdfgh.location`, 0.2.0 (20000), `arm64-v8a` |
 | SDK | `compileSdk 36`, `minSdk 31`, `targetSdk 31`, Java 17 |
 | Build | JDK 17 (release 21), Gradle 8.14.3, AGP 8.13.1 |
 | Kotlin | 2.2.21 |
@@ -60,7 +59,7 @@ invented fixes and is not published.
 
 1. In Home Assistant open **Settings → Devices & services → Add
    integration → OwnTracks**.
-2. Home Assistant shows a webhook URL and an optional encryption key. sokuseki
+2. Home Assistant shows a webhook URL and an optional encryption key. Location
    uses the unencrypted HTTP mode, so only the URL is needed. Keep it private:
    in HTTP mode the long webhook ID is the only secret.
 3. Enter the URL, a username (sent as `X-Limit-U`) and a device name (sent as
@@ -98,11 +97,11 @@ The screenshot build is made with `-Pdemo`:
 
 ```sh
 ./gradlew :app:assembleDebug -Pdemo
-# -> app/build/outputs/apk/demo/sokuseki-demo.apk
+# -> app/build/outputs/apk/demo/location-demo.apk
 ```
 
 It uses invented fixes, an invented webhook and no location, network or
-service. Its application id is `de.asdfghasdfgh.sokuseki.demo`, so it installs
+service. Its application id is `de.asdfghasdfgh.location.demo`, so it installs
 beside the real app. It must not be published.
 
 A release build needs the shared key in `signing/signing.keystore` and
@@ -168,7 +167,7 @@ for updates in deep sleep; without exact alarms Android may defer the watchdog.
 `v0.2.0`. The newest published release is `v0.1.1`; the download link always
 points at the newest release:
 
-<https://github.com/baud-9600/sokuseki/releases/latest/download/sokuseki.apk>
+<https://github.com/baud-9600/sokuseki/releases/latest/download/location.apk>
 
 Tested on a Mudita Kompakt running MuditaOS K 1.6.1 (Android 12):
 

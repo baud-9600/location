@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- sokuseki: launcher icon in the Mudita Kompakt stock style (81 grid, ring r=19.25 x 2.5,
+<!-- Location: launcher icon in the Mudita Kompakt stock style (81 grid, ring r=19.25 x 2.5,
      glyph stroke 2.5, black on transparent). A location pin for the OwnTracks client. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="81dp"

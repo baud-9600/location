@@ -3,7 +3,7 @@ name: Release
 # Pushing a v* tag builds the signed release APK and attaches it to a GitHub Release.
 # On main, tag.yml creates the tag and dispatches this workflow when versionName
 # changes. A manual tag still works, e.g.:
-#   git tag -a v0.2.0 -m "sokuseki 0.2.0" && git push origin v0.2.0
+#   git tag -a v0.2.0 -m "Location 0.2.0" && git push origin v0.2.0
 on:
   push:
     tags:
@@ -91,23 +91,23 @@ jobs:
 
       # Two copies of the same APK go up. The versioned name is what people end up
       # with in their downloads folder; the unversioned one keeps
-      #   .../releases/latest/download/sokuseki.apk
+      #   .../releases/latest/download/location.apk
       # working after the next release.
       - name: Rename APK and generate checksum
         run: |
-          apk_name="sokuseki-${GITHUB_REF_NAME}.apk"
+          apk_name="location-${GITHUB_REF_NAME}.apk"
           apk_path=$(find app/build/outputs/apk/release -maxdepth 1 -name '*.apk' | head -1)
           cp "$apk_path" "$apk_name"
           sha256sum "$apk_name" > "${apk_name}.sha256"
-          cp "$apk_path" sokuseki.apk
-          sha256sum sokuseki.apk > sokuseki.apk.sha256
+          cp "$apk_path" location.apk
+          sha256sum location.apk > location.apk.sha256
 
       - name: Create release
         uses: softprops/action-gh-release@v2
         with:
           files: |
-            sokuseki-*.apk
-            sokuseki-*.apk.sha256
-            sokuseki.apk
-            sokuseki.apk.sha256
+            location-*.apk
+            location-*.apk.sha256
+            location.apk
+            location.apk.sha256
           generate_release_notes: true
