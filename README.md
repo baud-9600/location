@@ -1,6 +1,6 @@
 # Location for the Mudita Kompakt
 
-[![build](https://github.com/baud-9600/sokuseki/actions/workflows/build.yml/badge.svg)](https://github.com/baud-9600/sokuseki/actions/workflows/build.yml) [![Open Weights Endorsed](https://kongeskog.github.io/boycott-claude/badges/open-weights-endorsed.svg)](https://kongeskog.github.io/boycott-claude/) [![Built Without Claude](https://kongeskog.github.io/boycott-claude/badges/no-claude.svg)](https://kongeskog.github.io/boycott-claude/)
+[![build](https://github.com/baud-9600/location/actions/workflows/build.yml/badge.svg)](https://github.com/baud-9600/location/actions/workflows/build.yml) [![Open Weights Endorsed](https://kongeskog.github.io/boycott-claude/badges/open-weights-endorsed.svg)](https://kongeskog.github.io/boycott-claude/) [![Built Without Claude](https://kongeskog.github.io/boycott-claude/badges/no-claude.svg)](https://kongeskog.github.io/boycott-claude/)
 
 An OwnTracks client for the Kompakt's e-ink screen. It posts
 OwnTracks-compatible location messages to a Home Assistant OwnTracks HTTP
@@ -167,7 +167,7 @@ for updates in deep sleep; without exact alarms Android may defer the watchdog.
 `v0.2.0`. The newest published release is `v0.1.1`; the download link always
 points at the newest release:
 
-<https://github.com/baud-9600/sokuseki/releases/latest/download/location.apk>
+<https://github.com/baud-9600/location/releases/latest/download/location.apk>
 
 Tested on a Mudita Kompakt running MuditaOS K 1.6.1 (Android 12):
 
