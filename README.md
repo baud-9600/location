@@ -30,7 +30,7 @@ invented fixes and is not published.
 | | |
 |---|---|
 | Device | Mudita Kompakt (Android 12, API 31), e-ink |
-| App | `de.asdfghasdfgh.location`, 0.2.0 (20000), `arm64-v8a` |
+| App | `de.asdfghasdfgh.location`, 0.2.1 (20001), `arm64-v8a` |
 | SDK | `compileSdk 36`, `minSdk 31`, `targetSdk 31`, Java 17 |
 | Build | JDK 17 (release 21), Gradle 8.14.3, AGP 8.13.1 |
 | Kotlin | 2.2.21 |
