@@ -178,9 +178,8 @@ Tested on a Mudita Kompakt running MuditaOS K 1.6.1 (Android 12):
 - after an app update the service restarted on its own;
 - with Wi-Fi and mobile data off, two fixes were queued and drained after the
   network returned, with the next request at HTTP 200;
-- the release APK is signed with the shared certificate
-  `311b5cbb24e690121d1d2df664cb879e7a88b74ffee5be87c897c04a59aa6665` and
-  installs over the previous release.
+- the release APK is signed with the rotated shared certificate
+  `b3d2470f787c9272c5db92e9a0308be8d66b17bdc8dd8d9870e6cd704faeb09f` and installs alongside the old package.
 
 There are unit tests for the payload, the request headers and the queue. There
 are no instrumentation tests.
