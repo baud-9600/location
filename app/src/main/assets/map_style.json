@@ -1,6 +1,6 @@
 {
   "version": 8,
-  "name": "Sokuseki e-ink",
+  "name": "Location e-ink",
   "glyphs": "https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf",
   "sources": {
     "openmaptiles": {

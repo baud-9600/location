@@ -3,7 +3,7 @@
     <string name="app_name">Standort</string>
 
     <string name="screen_title">Standort</string>
-    <string name="screen_subtitle">足跡 · OwnTracks → Home Assistant</string>
+    <string name="screen_subtitle">OwnTracks → Home Assistant</string>
     <string name="menu_title">Menü</string>
     <string name="settings_title">Einstellungen</string>
     <string name="menu_status_details">Statusdetails</string>
@@ -82,7 +82,7 @@
 
     <string name="notification_channel_name">Standort-Tracking</string>
     <string name="notification_channel_description">Sendet den Standort an Home Assistant</string>
-    <string name="notification_title">Sokuseki aktiv</string>
+    <string name="notification_title">Standort aktiv</string>
     <string name="notification_error">Fehler: %1$s</string>
     <string name="notification_last_sent">Zuletzt %1$s · %2$d in Warteschlange</string>
     <string name="notification_waiting">Warte auf ersten Standort-Fix</string>

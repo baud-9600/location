@@ -485,7 +485,7 @@ class TrackingService : Service() {
         val powerManager = getSystemService(PowerManager::class.java)
         powerManager.newWakeLock(
             PowerManager.PARTIAL_WAKE_LOCK,
-            "Sokuseki::location-cycle",
+            "Location::location-cycle",
         ).apply {
             setReferenceCounted(false)
             acquire(WAKE_LOCK_TIMEOUT_MS)
